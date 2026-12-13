@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>活动前软件安装指南 · 请同学们在活动开始前安装以下软件</title>
+<meta name="description" content="活动前软件安装指南：TRAE / WorkBuddy、GitHub 与学术资源专用浏览器、GitHub Desktop、Visual Studio Code 及其必备插件的完整安装步骤。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">AI</span>
+      <span class="brand-text">活动准备清单</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#sec-ai">AI 工具</a>
+      <a href="#sec-github">GitHub</a>
+      <a href="#sec-github-desktop">GitHub Desktop</a>
+      <a href="#sec-vscode">VS Code</a>
+      <a href="#sec-plugins">插件</a>
+      <a href="#sec-list">清单速览</a>
+      <a href="#sec-notes">提醒事项</a>
+    </nav>
+    <div class="nav-meta"><span class="dot"></span>安装指南</div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow g1"></div>
+    <div class="hero-glow g2"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-inner">
+      <span class="pill">活动开始前必读</span>
+      <h1>请同学们在活动开始前<br><em>安装以下软件</em></h1>
+      <p class="hero-sub">本页整理了本次活动所需的全部软件与访问方式，请按步骤完成安装。没有电脑可以安装手机版，但<strong>不推荐使用手机端</strong>；有电脑的同学必须携带电脑。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#sec-ai">开始安装</a>
+        <a class="btn btn-ghost" href="#sec-list">查看清单速览</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>4</b><span>项必装（含插件）</span></div>
+        <div class="stat"><b>2</b><span>选一 AI 编辑器</span></div>
+        <div class="stat"><b>1</b><span>条专用访问通道</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1 -->
+  <section class="section" id="sec-ai">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">01</span>
+        <div>
+          <h2>安装 AI 工具</h2>
+          <p>自带 AI 工作流的代码编辑器，二选一安装即可。</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-rail"><span class="step-badge">1</span></div>
+        <div class="step-body">
+          <h3>代码编辑器（自带 AI 工作流）二选一</h3>
+          <p class="step-desc">以下两款编辑器<strong>选择其中一个安装</strong>即可，都具备开箱可用的 AI 工作流。</p>
+
+          <div class="cards-2">
+            <article class="card card-recommend">
+              <div class="card-top">
+                <span class="card-tag">推荐 · 活动演示使用</span>
+              </div>
+              <h4>TRAE</h4>
+              <p>新用户（通过豆包、飞书账号注册）可以领取对应积分，每日签到也可以领取积分。</p>
+              <a class="card-link" href="https://www.trae.cn/" target="_blank" rel="noopener">https://www.trae.cn/<span>↗</span></a>
+              <div class="card-note">本次活动的演示环境使用 TRAE</div>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-tag tag-plain">备选</span>
+              </div>
+              <h4>WorkBuddy</h4>
+              <p>可以在应用商店直接找到并安装。新用户（通过 QQ、微信注册）可以领取对应积分，每日签到也可以领取积分。</p>
+              <div class="card-note">应用商店搜索「WorkBuddy」即可安装</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section class="section section-alt" id="sec-github">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">02</span>
+        <div>
+          <h2>访问代码托管网站 GitHub</h2>
+          <p>GitHub 链接：<a href="https://github.com/" target="_blank" rel="noopener">https://github.com/</a></p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <div class="callout-icon">!</div>
+        <div>
+          <b>若无法直接访问</b>
+          <p>我们选择使用学校给出的「开通国际学术资源访问专用通道」，按下面两步完成配置。</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-rail"><span class="step-badge">1</span></div>
+        <div class="step-body">
+          <h3>打开学术资源服务网址</h3>
+          <p class="step-desc">在通用浏览器（如 Chrome、Edge、360 等）中打开学术资源服务网址 <a href="https://scholar.edu.cn/" target="_blank" rel="noopener">https://scholar.edu.cn/</a>，找到「浏览器及工具下载」点击打开，如下图所示。</p>
+          <figure class="shot">
+            <button class="shot-btn" type="button" data-src="assets/images/image1.png" data-cap="学术资源服务首页 · 顶部导航「浏览器及工具下载」">
+              <img src="assets/images/image1.png" alt="学术资源服务首页，顶部导航栏中的「浏览器及工具下载」入口" loading="lazy">
+              <span class="shot-zoom">点击放大</span>
+            </button>
+            <figcaption>学术资源服务首页 · 顶部导航「浏览器及工具下载」</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-rail"><span class="step-badge">2</span></div>
+        <div class="step-body">
+          <h3>下载对应系统的专用浏览器</h3>
+          <p class="step-desc">根据个人操作系统下载对应的专用浏览器进行安装。通过专用浏览器可以稳定访问。</p>
+          <figure class="shot">
+            <button class="shot-btn" type="button" data-src="assets/images/image2.png" data-cap="浏览器及工具下载 · 选择 Windows 或 macOS 版本">
+              <img src="assets/images/image2.png" alt="浏览器及工具下载页面，可选择 Windows 或 macOS 版本的专用浏览器" loading="lazy">
+              <span class="shot-zoom">点击放大</span>
+            </button>
+            <figcaption>浏览器及工具下载 · 选择 Windows 或 macOS 版本</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="callout callout-tip">
+        <div class="callout-icon">!</div>
+        <div>
+          <b>如果装的是千问这类 AI 助手</b>
+          <p>打开后默认是<strong>对话界面，不是浏览器</strong>。请点击左侧边栏从上往下数第二个入口「<strong>AI 浏览器</strong>」，再在里面输入网址访问，不要在对话框里直接提问网址。</p>
+        </div>
+      </div>
+
+      <figure class="shot">
+        <button class="shot-btn" type="button" data-src="assets/images/image5.jpg" data-cap="AI 助手界面 · 在左侧边栏选择「AI 浏览器」">
+          <img src="assets/images/image5.jpg" alt="AI 助手主界面，左侧边栏包含新对话、云空间、AI 浏览器等入口" loading="lazy">
+          <span class="shot-zoom">点击放大</span>
+        </button>
+        <figcaption>AI 助手界面 · 在左侧边栏选择「AI 浏览器」</figcaption>
+      </figure>
+
+      <div class="callout callout-info">
+        <div class="callout-icon">i</div>
+        <div>
+          <b>打不开的链接，复制到专用浏览器里访问</b>
+          <p>本页链接点击后会用<strong>系统默认浏览器</strong>打开，<strong>不会自动走学术专用通道</strong>。其中 VS Code 下载页、TRAE 官网等国内可以直接访问，正常点击即可；<strong>GitHub 等打不开的链接</strong>，请在链接上<strong>右键选择「复制链接地址」</strong>（手机端长按链接复制），再粘贴到<strong>学术资源专用浏览器</strong>的地址栏里打开。也可以把专用浏览器设为系统默认浏览器，之后点链接就会直接走通道。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section class="section" id="sec-github-desktop">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">03</span>
+        <div>
+          <h2>安装 GitHub Desktop</h2>
+          <p>桌面端代码管理工具，活动中的代码托管与同步都要用到它，属于必装项。</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-rail"><span class="step-badge">1</span></div>
+        <div class="step-body">
+          <h3>下载并安装</h3>
+          <p class="step-desc">通过应用商店下载桌面端 <strong>GitHub Desktop</strong>，也可以直接打开官网 <a href="https://desktop.github.com/" target="_blank" rel="noopener">https://desktop.github.com/</a> 下载对应系统版本。</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-rail"><span class="step-badge">2</span></div>
+        <div class="step-body">
+          <h3>注册并登录 GitHub 账号</h3>
+          <p class="step-desc">还没有账号的话，先在 <a href="https://github.com/signup" target="_blank" rel="noopener">https://github.com/signup</a> 注册；安装完成后用该账号登录 GitHub Desktop。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 -->
+  <section class="section section-alt" id="sec-vscode">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">04</span>
+        <div>
+          <h2>安装代码编辑器 VS Code</h2>
+          <p>下载网址：<a href="https://code.visualstudio.com/Download" target="_blank" rel="noopener">https://code.visualstudio.com/Download</a></p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-rail"><span class="step-badge">1</span></div>
+        <div class="step-body">
+          <h3>前往官方下载页面</h3>
+          <p class="step-desc">打开下载页面后，根据个人操作系统（Windows / macOS / Linux）点击对应的 Download 按钮即可。</p>
+          <figure class="shot">
+            <button class="shot-btn" type="button" data-src="assets/images/image3.png" data-cap="VS Code 下载页面 · 按系统选择对应版本">
+              <img src="assets/images/image3.png" alt="VS Code 下载页面，按 Windows、macOS、Linux 分别提供下载入口" loading="lazy">
+              <span class="shot-zoom">点击放大</span>
+            </button>
+            <figcaption>VS Code 下载页面 · 按系统选择对应版本</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="step" id="sec-plugins">
+        <div class="step-rail"><span class="step-badge">2</span></div>
+        <div class="step-body">
+          <h3>安装必要插件</h3>
+          <p class="step-desc">点击最左侧活动栏的「扩展」图标（从上往下第五个），在面板顶部点击「在商店搜索扩展」，搜索插件名称后点击 <strong>Install</strong> 安装。装完中文语言包后按提示重新加载窗口即可切换为中文界面。</p>
+          <figure class="shot">
+            <button class="shot-btn" type="button" data-src="assets/images/image4.png" data-cap="扩展面板 · 左侧红框为扩展图标，顶部搜索插件名，选中后在右侧详情页安装">
+              <img src="assets/images/image4.png" alt="VS Code 扩展面板，左侧活动栏扩展图标与顶部搜索框已用红框标出，正在搜索并打开中文语言包详情页" loading="lazy">
+              <span class="shot-zoom">点击放大</span>
+            </button>
+            <figcaption>扩展面板 · 左侧红框是扩展图标，顶部搜索框输入插件名，选中后在右侧详情页安装</figcaption>
+          </figure>
+
+          <div class="ext-grid">
+            <article class="ext-card ext-must">
+              <div class="ext-head">
+                <h4>汉化插件</h4>
+                <span class="ext-flag must">必装</span>
+              </div>
+              <ul class="ext-items">
+                <li>
+                  <b>Chinese (Simplified) (简体中文) Language Pack</b>
+                  <span>中文界面语言包，安装后按提示重启即可切换为中文界面。</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="ext-card">
+              <div class="ext-head">
+                <h4>提效插件</h4>
+                <span class="ext-flag cond">选择性安装</span>
+              </div>
+              <ul class="ext-items">
+                <li>
+                  <b>Code Runner</b>
+                  <span>安装后右上角可以直接点击运行代码，不用切终端，快捷运行代码。</span>
+                </li>
+                <li>
+                  <b>Project Manager</b>
+                  <span>用于管理多个项目，把所有项目都收拢在一个列表里。</span>
+                </li>
+                <li>
+                  <b>Indent-Rainbow</b>
+                  <span>缩进彩虹，按嵌套层级给缩进显示不同颜色，代码结构一眼看清。</span>
+                </li>
+                <li>
+                  <b>Document Viewer</b>
+                  <span>预览查看文件，可直接在编辑器里预览 Word、Excel、PDF、Markdown 等常用文件。</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="ext-card">
+              <div class="ext-head">
+                <h4>Markdown 文档插件</h4>
+                <span class="ext-flag cond">选择安装</span>
+              </div>
+              <ul class="ext-items">
+                <li>
+                  <b>Markdown All in One</b>
+                  <span>Markdown 格式文档编辑器，提供快捷键、目录等编写辅助。</span>
+                </li>
+                <li>
+                  <b>Markdown Preview Enhanced</b>
+                  <span>用于预览 Markdown 文件，支持导出与更丰富的渲染效果。</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="ext-card">
+              <div class="ext-head">
+                <h4>编程开发插件</h4>
+                <span class="ext-flag cond">按需安装</span>
+              </div>
+              <div class="ext-sub">
+                <span class="ext-sub-label">C 语言</span>
+                <p>C/C++ Extension Pack · C/C++ · C/C++ DevTools</p>
+                <p class="ext-tip">推荐直接装 C/C++ Extension Pack，它已包含 C/C++ 本体与配色主题，不必重复安装；C/C++ DevTools 按需再加。</p>
+              </div>
+              <div class="ext-sub">
+                <span class="ext-sub-label">Python</span>
+                <p>Python · Python Debugger · Python Environments · Pylance</p>
+              </div>
+              <div class="ext-sub">
+                <span class="ext-sub-label">LaTeX</span>
+                <p>LaTeX Workshop</p>
+              </div>
+            </article>
+
+            <article class="ext-card">
+              <div class="ext-head">
+                <h4>AI 编程助手</h4>
+                <span class="ext-flag cond">可选</span>
+              </div>
+              <ul class="ext-items">
+                <li>
+                  <b>GitHub Copilot（新版 VS Code 已内置，不用另外装）</b>
+                  <span>较新的 VS Code 安装包里已自带 GitHub Copilot，不需要再去扩展市场搜索安装。打开 VS Code 后点右上角的 Copilot 图标（或按 Ctrl+Alt+I）即可唤出对话面板，按提示用 GitHub 账号登录授权。</span>
+                </li>
+                <li>
+                  <b>额度怎么来</b>
+                  <span>登录后默认有 Copilot 免费额度，每月可用的补全与对话次数有限；学生可以通过 GitHub 学生包申请免费的学生版，学校或组织有授权也可直接用。</span>
+                </li>
+              </ul>
+              <p class="ext-tip">内置不等于开箱即用：没登录、没有额度或网络不通时，Copilot 会提示无权限，这不影响手写代码，也不影响活动。本次活动演示统一使用 TRAE。</p>
+            </article>
+
+            <article class="ext-card wide warn">
+              <div class="ext-head">
+                <h4>装完必看的注意事项</h4>
+                <span class="ext-flag cond">避坑</span>
+              </div>
+              <ol class="tip-list">
+                <li><b>中文语言包装完要重启窗口</b>按 Ctrl+Shift+P 输入 Reload Window 回车重载，或直接关掉 VS Code 重新打开，界面才会变成中文。</li>
+                <li><b>Code Runner 跑需要输入的程序会卡住</b>它默认在「输出」面板运行，程序要求键盘输入时输不进去。在设置里搜索 Code-runner: Run In Terminal 并勾选，改为在终端里运行即可。</li>
+                <li><b>只装 VS Code 和插件不能编译 C/C++</b>Windows 还需要编译器：可安装 MinGW-w64（如 <a href="https://winlibs.com/" target="_blank" rel="noopener">winlibs</a>、TDM-GCC）或 <a href="https://visualstudio.microsoft.com/visual-cpp-build-tools/" target="_blank" rel="noopener">Visual Studio Build Tools</a>，并把编译器的 bin 目录加入系统 PATH，否则会提示找不到 gcc 或 cl。</li>
+                <li><b>插件按需安装，不要一次全装</b>装太多会明显拖慢启动，按你实际要写的语言选择对应插件就够了。</li>
+              </ol>
+            </article>
+
+            <article class="ext-card wide">
+              <div class="ext-head">
+                <h4>推荐补充（都是常用插件，按兴趣装）</h4>
+                <span class="ext-flag cond">补充</span>
+              </div>
+              <ul class="ext-items cols2">
+                <li>
+                  <b>Prettier</b>
+                  <span>代码格式化，保存时自动排版，统一代码风格。</span>
+                </li>
+                <li>
+                  <b>Error Lens</b>
+                  <span>把报错和警告直接显示在出错那一行，不用再翻「问题」面板。</span>
+                </li>
+                <li>
+                  <b>Live Server</b>
+                  <span>写网页时一键启动本地服务，保存后浏览器自动刷新。</span>
+                </li>
+                <li>
+                  <b>GitLens</b>
+                  <span>看清每一行代码是谁、什么时候改的，配合 GitHub 使用很直观。</span>
+                </li>
+                <li>
+                  <b>Markdown PDF</b>
+                  <span>把 Markdown 直接导出为 PDF，交作业、交报告很方便。</span>
+                </li>
+                <li>
+                  <b>设置同步（VS Code 内置，无需安装）</b>
+                  <span>用 GitHub 账号登录后即可同步插件与设置，换电脑不用重装。</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5 -->
+  <section class="section" id="sec-list">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">05</span>
+        <div>
+          <h2>安装清单速览</h2>
+          <p>对照下表逐项确认，勾选标记会保存在本机浏览器中。第 2 项按网络情况决定，其余为必装。</p>
+        </div>
+      </div>
+
+      <div class="checklist" id="checklist">
+        <label class="check-row">
+          <input type="checkbox" data-key="ck1" data-required="1">
+          <span class="check-box"></span>
+          <span class="check-main">
+            <b>1 · TRAE 或 WorkBuddy（二选一）</b>
+            <span class="check-sub">trae.cn 或应用商店安装 · 必装</span>
+          </span>
+          <span class="check-flag must">必装</span>
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox" data-key="ck2">
+          <span class="check-box"></span>
+          <span class="check-main">
+            <b>2 · 学术资源专用浏览器</b>
+            <span class="check-sub">scholar.edu.cn → 浏览器及工具下载 · 视网络情况</span>
+          </span>
+          <span class="check-flag cond">按需</span>
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox" data-key="ck3" data-required="1">
+          <span class="check-box"></span>
+          <span class="check-main">
+            <b>3 · GitHub Desktop + GitHub 账号</b>
+            <span class="check-sub">应用商店或 desktop.github.com 下载 · 必装</span>
+          </span>
+          <span class="check-flag must">必装</span>
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox" data-key="ck4" data-required="1">
+          <span class="check-box"></span>
+          <span class="check-main">
+            <b>4 · Visual Studio Code</b>
+            <span class="check-sub">code.visualstudio.com/Download · 必装</span>
+          </span>
+          <span class="check-flag must">必装</span>
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox" data-key="ck5" data-required="1">
+          <span class="check-box"></span>
+          <span class="check-main">
+            <b>5 · VS Code 必要插件</b>
+            <span class="check-sub">中文语言包必装 · 提效 / Markdown / 开发插件按需安装</span>
+          </span>
+          <span class="check-flag must">必装</span>
+        </label>
+      </div>
+
+      <div class="check-progress">
+        <div class="cp-bar"><i id="cpFill"></i></div>
+        <span id="cpText">必装项已完成 0 / 4</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6 -->
+  <section class="section section-alt" id="sec-notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">06</span>
+        <div>
+          <h2>提醒事项</h2>
+          <p>开始安装前，请先看一眼这几条。</p>
+        </div>
+      </div>
+
+      <ol class="notes">
+        <li><b>提前完成安装与注册</b><span>请提前完成安装与账号注册，避免占用活动时间。</span></li>
+        <li><b>先试运行一次</b><span>安装完成后建议先打开一次软件，确认可以正常启动。</span></li>
+        <li><b>网络问题优先走专用通道</b><span>如遇网络访问问题，优先使用学校学术资源专用浏览器。</span></li>
+        <li><b>带上电脑</b><span>活动当天请携带已安装好上述软件的电脑。</span></li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div>
+      <b>活动前软件安装指南</b>
+      <p>内容整理自活动通知文件《请同学们在活动开始前安装以下软件》。</p>
+    </div>
+    <div class="foot-links">
+      <a href="https://www.trae.cn/" target="_blank" rel="noopener">TRAE</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://desktop.github.com/" target="_blank" rel="noopener">GitHub Desktop</a>
+      <a href="https://scholar.edu.cn/" target="_blank" rel="noopener">学术资源服务</a>
+      <a href="https://code.visualstudio.com/Download" target="_blank" rel="noopener">VS Code</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" type="button" aria-label="关闭">×</button>
+  <figure class="lb-fig">
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
